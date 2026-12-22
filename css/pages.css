@@ -766,6 +766,7 @@
 .video-showcase-media {
   background-color: var(--color-navy-950);
   position: relative;
+  min-height: 240px;
   display: flex;
   align-items: center;
   justify-content: center;
