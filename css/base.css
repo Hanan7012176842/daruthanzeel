@@ -1,0 +1,345 @@
+/**
+ * Base Typography & Layout Reset
+ * Modern Editorial Educational Aesthetics
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--color-slate-700);
+  background-color: var(--color-white);
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Headings with Editorial Authority */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-navy-900);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* =============================================
+   Bilingual visibility: show ML content only in ML mode
+   ============================================= */
+
+/* Malayalam-only blocks: hidden by default in EN mode */
+.ml-only,
+h1.ml-only, h2.ml-only, h3.ml-only, h4.ml-only,
+p.ml-only, span.ml-only, div.ml-only {
+  display: none !important;
+}
+
+/* Show only when ML active */
+html.ml-active .ml-only,
+html.ml-active h1.ml-only,
+html.ml-active h2.ml-only,
+html.ml-active h3.ml-only,
+html.ml-active h4.ml-only,
+html.ml-active p.ml-only,
+html.ml-active span.ml-only,
+html.ml-active div.ml-only {
+  display: block !important;
+}
+
+/* English-only blocks: visible by default */
+.en-only,
+h1.en-only, h2.en-only, h3.en-only, h4.en-only,
+p.en-only, span.en-only, div.en-only {
+  display: block !important;
+}
+
+/* Hide EN blocks when ML active */
+html.ml-active .en-only,
+html.ml-active h1.en-only,
+html.ml-active h2.en-only,
+html.ml-active h3.en-only,
+html.ml-active h4.en-only,
+html.ml-active p.en-only,
+html.ml-active span.en-only,
+html.ml-active div.en-only {
+  display: none !important;
+}
+
+/* Malayalam Font Support - Anek Malayalam */
+.font-malayalam, .ml-text, [lang="ml"], html.ml-active {
+  font-family: var(--font-malayalam) !important;
+  line-height: 1.8;
+}
+
+html.ml-active body,
+html.ml-active button,
+html.ml-active input,
+html.ml-active textarea,
+html.ml-active select,
+html.ml-active optgroup {
+  font-family: var(--font-malayalam), var(--font-body) !important;
+}
+
+html.ml-active h1,
+html.ml-active h2,
+html.ml-active h3,
+html.ml-active h4,
+html.ml-active h5,
+html.ml-active h6,
+html.ml-active .hero-title,
+html.ml-active .stat-title,
+html.ml-active .section-title {
+  font-family: var(--font-malayalam), var(--font-heading) !important;
+  letter-spacing: normal;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+html.ml-active .nav-link,
+html.ml-active .drawer-link,
+html.ml-active .btn,
+html.ml-active .section-tag,
+html.ml-active .stat-label,
+html.ml-active .dropdown-item,
+html.ml-active .drawer-sublink,
+html.ml-active .filter-btn,
+html.ml-active .breadcrumb {
+  font-family: var(--font-malayalam), var(--font-heading) !important;
+  letter-spacing: normal;
+}
+
+html.ml-active p,
+html.ml-active .hero-lead,
+html.ml-active .section-subtitle,
+html.ml-active .feature-card-desc,
+html.ml-active .footer-desc,
+html.ml-active .contact-card p,
+html.ml-active .activity-card-desc,
+html.ml-active .drawer-lang-title {
+  font-family: var(--font-malayalam), var(--font-body) !important;
+  line-height: 1.8;
+}
+
+html.ml-active .hero-title,
+html.ml-active .cta-banner h2,
+html.ml-active .message-text,
+html.ml-active blockquote,
+html.ml-active .font-serif {
+  font-family: var(--font-malayalam) !important;
+  font-style: normal !important;
+}
+
+
+h1 {
+  font-size: clamp(2.35rem, 4.5vw + 0.5rem, 3.75rem);
+  font-weight: 800;
+  margin-bottom: var(--space-4);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 2.8vw + 0.5rem, 2.5rem);
+  margin-bottom: var(--space-3);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: clamp(1.3rem, 1.6vw + 0.4rem, 1.75rem);
+  margin-bottom: var(--space-2);
+}
+
+h4 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-2);
+}
+
+p {
+  margin-bottom: var(--space-4);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--color-navy-700);
+  text-decoration: none;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-gold-500);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+}
+
+/* Accessibility */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  padding: var(--space-3) var(--space-6);
+  z-index: 9999;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: top var(--transition-fast);
+  border: 1px solid var(--color-gold-400);
+}
+
+.skip-link:focus {
+  top: 20px;
+  outline: 3px solid var(--color-gold-300);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-gold-400);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 3vw, 2rem);
+  padding-right: clamp(1rem, 3vw, 2rem);
+}
+
+.section-padding {
+  padding-top: clamp(4rem, 7vw, 6rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.section-padding-sm {
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.bg-slate {
+  background-color: var(--color-slate-50);
+}
+
+.bg-white {
+  background-color: var(--color-white);
+}
+
+.bg-navy {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+}
+
+.bg-navy h1, .bg-navy h2, .bg-navy h3, .bg-navy h4 {
+  color: var(--color-white);
+}
+
+/* Elegant Section Headers */
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto clamp(2.5rem, 5vw, 3.75rem) auto;
+}
+
+.section-header.text-left {
+  text-align: left;
+  margin-left: 0;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-gold-600);
+  background: var(--color-gold-50);
+  border: 1px solid var(--color-gold-200);
+  padding: 0.4rem 1.1rem;
+  border-radius: var(--radius-full);
+  margin-bottom: var(--space-3);
+}
+
+.section-tag.tag-navy {
+  color: var(--color-navy-800);
+  background: var(--color-navy-50);
+  border-color: var(--color-navy-100);
+}
+
+.section-subtitle {
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  color: var(--color-slate-500);
+  line-height: 1.65;
+}
+
+.text-gold {
+  color: var(--color-gold-400);
+}
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-6 { gap: var(--space-6); }
+.gap-8 { gap: var(--space-8); }
+
+.grid { display: grid; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-8); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-8); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-6); }

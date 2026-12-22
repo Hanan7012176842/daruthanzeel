@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%" role="img" aria-label="Educator Portrait Avatar">
+  <defs>
+    <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b48" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#avatarBg)" />
+  <circle cx="200" cy="140" r="60" fill="#f8fafc" />
+  <path d="M100 360 C100 260, 300 260, 300 360 Z" fill="#f8fafc" />
+  <!-- Academic Stole / Gold Sash -->
+  <path d="M165 240 L185 360 L215 360 L235 240 L215 240 L200 280 L185 240 Z" fill="#d97706" />
+  <!-- Gold Badge Crest -->
+  <circle cx="200" cy="220" r="16" fill="#f59e0b" stroke="#ffffff" stroke-width="2" />
+</svg>

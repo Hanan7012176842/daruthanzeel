@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" role="img" aria-label="Field Trips">
+    <rect width="600" height="400" fill="#0f766e"/>
+    <polygon points="80,310 240,110 400,310" fill="#115e59"/>
+    <polygon points="230,310 370,140 520,310" fill="#134e4a"/>
+    <circle cx="470" cy="90" r="35" fill="#fef08a"/>
+    <text x="50" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" fill="#ffffff">FIELD TRIPS &amp; EXCURSIONS</text>
+    <text x="50" y="370" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#ccfbf1">Experiential Learning &amp; Nature Expeditions</text>
+  </svg>

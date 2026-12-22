@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  <title>Sports, Arts &amp; Extracurricular Activities | Daruthanzeel Academy</title>
+  <meta name="description"
+    content="Explore athletic coaching, arts programs, literary clubs, seminars, field trips, and extracurricular activities at Daruthanzeel Academy.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <link rel="canonical" href="activities.html">
+</head>
+
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">Skip to main content</a>
+
+  <!-- Primary Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo & Brand -->
+      <a href="index.html" class="brand-logo" aria-label="Daruthanzeel Academy Home">
+        <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img" width="52"
+          height="48">
+        <img src="assets/images/logo-wordmark.png" alt="Daruthanzeel Academy" class="brand-wordmark-img" width="188"
+          height="36">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li class="nav-item"><a href="academics.html" class="nav-link" data-i18n="nav.academics">Academics</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="activities.html" class="nav-link active" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="nav.activities">Activities</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+            <div class="dropdown-menu" role="menu">
+              <a href="activities.html#sports" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.sports">Sports &amp; Athletics</span>
+              </a>
+              <a href="activities.html#arts" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.arts">Arts &amp; Culture</span>
+              </a>
+              <a href="activities.html#extracurricular" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.extracurricular">Extracurricular</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="header-cta">
+          <!-- Desktop Language Switcher -->
+          <div class="lang-switcher" role="group" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="ml" aria-pressed="false">മലയാളം</button>
+          </div>
+
+          <a href="https://wa.me/919633712338?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Daruthanzeel%20Academy%2C%20Kulangarapeedika."
+            class="btn btn-gold btn-sm" target="_blank" rel="noopener noreferrer"><span data-i18n="nav.inquire">Inquire
+              Now</span></a>
+        </div>
+      </nav>
+
+      <!-- Mobile Right Controls (Language Switcher + Hamburger) -->
+      <div class="header-mobile-right">
+        <div class="lang-switcher lang-switcher-sm" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ml" aria-pressed="false">മലയാളം</button>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle" aria-label="Open mobile navigation" aria-expanded="false"
+          aria-controls="mobileDrawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img" width="40"
+          height="37">
+        <img src="assets/images/logo-wordmark-light.png" alt="Daruthanzeel Academy" class="brand-wordmark-img"
+          width="140" height="27">
+      </div>
+      <button class="drawer-close" id="mobileNavClose" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <!-- Drawer Language Switcher -->
+      <div class="drawer-lang-selector">
+        <div class="drawer-lang-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span data-i18n="nav.lang_label">Language:</span>
+        </div>
+        <div class="lang-switcher" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ml">മലയാളം</button>
+        </div>
+      </div>
+
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="drawer-link" data-i18n="nav.about">About Us</a>
+      <a href="academics.html" class="drawer-link" data-i18n="nav.academics">Academics</a>
+      <div>
+        <button class="drawer-submenu-toggle" aria-expanded="false">
+          <span data-i18n="nav.activities">Activities</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+        <div class="drawer-submenu">
+          <a href="activities.html#sports" class="drawer-sublink" data-i18n="nav.sports">Sports &amp; Athletics</a>
+          <a href="activities.html#arts" class="drawer-sublink" data-i18n="nav.arts">Arts &amp; Culture</a>
+          <a href="activities.html#extracurricular" class="drawer-sublink"
+            data-i18n="nav.extracurricular">Extracurricular</a>
+        </div>
+      </div>
+      <a href="gallery.html" class="drawer-link" data-i18n="nav.gallery">Photo Gallery</a>
+      <a href="contact.html" class="drawer-link" data-i18n="nav.contact">Contact Us</a>
+    </div>
+    <div class="drawer-footer">
+      <a href="https://wa.me/919633712338?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Daruthanzeel%20Academy%2C%20Kulangarapeedika."
+        class="btn btn-gold btn-full" target="_blank" rel="noopener noreferrer"><span
+          data-i18n="nav.inquire_full">Inquire Now</span></a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Inner Hero -->
+    <section class="inner-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span data-i18n="nav.activities">Activities</span>
+        </div>
+        <h1 data-i18n="activities.hero.title">Sports, Arts &amp; Extracurricular Activities</h1>
+        <p data-i18n="activities.hero.desc">Explore athletic coaching, arts programs, literary clubs, seminars, field
+          trips, and vibrant extracurricular activities.</p>
+      </div>
+    </section>
+
+    <!-- Activity Subnav Jump Links -->
+    <div class="container" style="padding-top: var(--space-8);">
+      <div class="activity-subnav" role="navigation" aria-label="Activities sections">
+        <a href="#sports" class="activity-subnav-btn active">Sports, WiSE &amp; Assembly</a>
+        <a href="#arts" class="activity-subnav-btn">Arts &amp; Book Talk</a>
+        <a href="#extracurricular" class="activity-subnav-btn">Programs &amp; Events</a>
+      </div>
+    </div>
+
+    <!-- 1. SPORTS, WISE & CAMPUS LIFE SECTION -->
+    <section class="section-padding-sm bg-white" id="sports">
+      <div class="container">
+        <div class="activity-section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" />
+          </svg>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);">Sports, WiSE Scholarship
+            &amp; Campus Life</h2>
+        </div>
+        <p style="color: var(--color-slate-600); max-width: 800px; margin-bottom: var(--space-8);">
+          Daruthanzeel Academy encourages holistic student growth through active sports meets, Wisdom Education Board
+          scholarship examinations, disciplined morning assemblies, and civic observances.
+        </p>
+
+        <!-- Featured Sports Day Video (Audio Removed) -->
+        <div class="video-showcase-card" style="margin-top: 0; margin-bottom: var(--space-8);">
+          <div class="video-showcase-media">
+            <video controls muted playsinline preload="metadata" poster="images/2.jpeg"
+              aria-label="Daruthanzeel Academy Sports Day Video">
+              <source src="images/sports-day.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <div class="video-showcase-body">
+            <span class="section-tag" style="align-self: flex-start;">Sports &amp; Recreation</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.55rem; margin: 0;">Daruthanzeel Academy Sports Day
+              Highlights</h3>
+            <p style="color: var(--color-slate-600); font-size: var(--text-sm); line-height: 1.7; margin: 0;">
+              Highlights from our student sports and athletic activities fostering teamwork, energy, physical fitness,
+              and joyful camaraderie among learners at Kulangarapeedika.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- WiSE Scholarship -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.40 PM.jpeg"
+                alt="WiSE Wisdom Scholarship Examination 2026 Award Ceremony" loading="lazy">
+              <span class="card-tag">WiSE 2026</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">WiSE Scholarship Examination</h4>
+              <p>Focused preparation and mentorship for the Wisdom Education Board WiSE Scholarship Examination,
+                honoring top scholars with Certificates of Excellence.</p>
+            </div>
+          </div>
+
+          <!-- Morning Assembly -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/2.jpeg" alt="Morning Assembly at Daruthanzeel Academy Courtyard" loading="lazy">
+              <span class="card-tag">Campus Assembly</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Morning Assembly &amp; Discipline</h4>
+              <p>Structured outdoor campus assemblies nurturing punctuality, teamwork, value talks, and community spirit
+                among students and teachers.</p>
+            </div>
+          </div>
+
+          <!-- Flag Day & Civic Values -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.50 PM.jpeg"
+                alt="Independence Day Flag Hoisting at Daruthanzeel Academy" loading="lazy">
+              <span class="card-tag">Civic Celebrations</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Independence Day &amp; Civic Spirit</h4>
+              <p>Patriotic flag hoisting ceremonies, student rallies, and civic awareness gatherings instilling love for
+                nation and social harmony.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ARTS & BOOK TALK SECTION -->
+    <section class="section-padding-sm bg-slate" id="arts" style="margin-top: var(--space-8);">
+      <div class="container">
+        <div class="activity-section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);">Book Talk, Arts &amp;
+            Literary Programs</h2>
+        </div>
+        <p style="color: var(--color-slate-600); max-width: 800px; margin-bottom: var(--space-8);">
+          Student creativity thrives at Daruthanzeel Academy through Book Talk competitions, fine art workshops, drawing
+          showcases, and literary platforms.
+        </p>
+
+        <div class="grid grid-3">
+          <!-- Book Talk 2026 -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.41 PM.jpeg"
+                alt="Book Talk 2026 Winner Cheque — Daruthanzeel Academy, Kulangarapeedika" loading="lazy">
+              <span class="card-tag">Book Talk 2026</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Book Talk &amp; Reading Champions</h4>
+              <p>Our student team won the Wisdom Education Board Book Talk 2026 title and ₹3,000 prize through dedicated
+                reading, analysis, and public speaking.</p>
+            </div>
+          </div>
+
+          <!-- My India Drawing & Coloring -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/3.jpeg" alt="Students Displaying My India Creative Artworks at Daruthanzeel Academy"
+                loading="lazy">
+              <span class="card-tag">Art &amp; Creativity</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">"My India" Drawing &amp; Coloring</h4>
+              <p>Creative expression competitions and themed art days encouraging young learners across primary classes
+                to showcase artistic talent.</p>
+            </div>
+          </div>
+
+          <!-- Hadiya Balasanganam -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/1.jpeg" alt="Hadiya Balasanganam State Inauguration at Daruthanzeel Academy"
+                loading="lazy">
+              <span class="card-tag">Balavedi</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Hadiya Balasanganam &amp; Literary Stages</h4>
+              <p>Hosting Wisdom Balavedi programs such as the Hadiya Balasanganam State Inauguration to cultivate
+                confidence, storytelling, and oratory.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ACADEMY PROGRAMS & EVENTS SECTION -->
+    <section class="section-padding-sm bg-white" id="extracurricular" style="margin-top: var(--space-8);">
+      <div class="container">
+        <div class="activity-section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);">Al-Falah Program, Parents'
+            Meet &amp; Events</h2>
+        </div>
+        <p style="color: var(--color-slate-600); max-width: 800px; margin-bottom: var(--space-8);">
+          Enriching our learning community through specialized programs, Praveshanolsavam celebrations, and active
+          parent-teacher collaboration.
+        </p>
+
+        <div class="grid grid-3">
+          <!-- Al-Falah Program -->
+          <div class="card">
+            <div class="card-media">
+              <img src="arts/photo_6116326952323977197_y.jpg"
+                alt="Al-Falah Program Praveshanolsavam 2026 at Daruthanzeel Academy" loading="lazy">
+              <span class="card-tag">Al-Falah Program</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Al-Falah Program &amp; Praveshanolsavam</h4>
+              <p>Structured moral and Islamic foundation program welcomed each academic year with Praveshanolsavam
+                inaugurations and student gifts.</p>
+            </div>
+          </div>
+
+          <!-- Parents Conference -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/8.jpeg" alt="Parents Conference 2026 at Daruthanzeel Academy Kulangarapeedika"
+                loading="lazy">
+              <span class="card-tag">Parents' Conference</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Parents' Conference &amp; Felicitation</h4>
+              <p>Regular parent-teacher conferences and award ceremonies uniting families and mentors to guide every
+                child's academic and moral growth.</p>
+            </div>
+          </div>
+
+          <!-- Creative Workshops -->
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.51 PM.jpeg"
+                alt="Classroom Art Workshop at Daruthanzeel Academy" loading="lazy">
+              <span class="card-tag">Student Workshops</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Interactive Classroom Workshops</h4>
+              <p>Hands-on activity days, collaborative group learning, and talent recognition awards fostering joyful
+                participation throughout the year.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section-padding-sm bg-slate" style="margin-top: var(--space-8);">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Inspire Your Child's Passions</h2>
+          <p>Every student is encouraged to participate in at least one sport and one cultural discipline every academic
+            term.</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/919633712338?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Daruthanzeel%20Academy%2C%20Kulangarapeedika."
+              class="btn btn-gold btn-lg" target="_blank" rel="noopener noreferrer"><span>Inquire with
+                Admissions</span></a>
+            <a href="gallery.html" class="btn btn-outline-white btn-lg"><span>View Activities Gallery</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: var(--space-4);"
+            aria-label="Daruthanzeel Academy Home">
+            <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img"
+              width="52" height="48">
+            <img src="assets/images/logo-wordmark-light.png" alt="Daruthanzeel Academy" class="brand-wordmark-img"
+              width="188" height="36">
+          </a>
+          <p class="footer-desc" data-i18n="footer.about_desc">Daruthanzeel Academy fosters well-rounded individuals
+            through sports, arts, and dynamic extracurricular programs.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.quick_links">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">&rarr; <span data-i18n="nav.home">Home</span></a></li>
+            <li><a href="about.html">&rarr; <span data-i18n="nav.about">About Us</span></a></li>
+            <li><a href="academics.html">&rarr; <span data-i18n="nav.academics">Academics</span></a></li>
+            <li><a href="activities.html">&rarr; <span data-i18n="nav.activities">Activities</span></a></li>
+            <li><a href="gallery.html">&rarr; <span data-i18n="nav.gallery">Gallery</span></a></li>
+            <li><a href="contact.html">&rarr; <span data-i18n="nav.contact">Contact Us</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="nav.activities">Disciplines</h4>
+          <ul class="footer-links">
+            <li><a href="activities.html#sports">&rarr; <span data-i18n="nav.sports">Sports &amp; Athletics</span></a>
+            </li>
+            <li><a href="activities.html#arts">&rarr; <span data-i18n="nav.arts">Arts &amp; Culture</span></a></li>
+            <li><a href="activities.html#extracurricular">&rarr; <span
+                  data-i18n="nav.extracurricular">Extracurricular</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact_title">Contact</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <a href="https://www.google.com/maps/search/?api=1&query=Daruthanzeel+Academy+Kulangarapeedika+Kozhikode+South+Kerala+673002"
+                target="_blank" rel="noopener noreferrer">Kulangarapeedika, Kozhikode South, Kerala &mdash; 673002</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+919633712338">+91 96337 12338 (WhatsApp &amp; Office)</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:office@daruthanzeel.in">office@daruthanzeel.in</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>&copy; 2026 <span data-i18n="footer.rights">Daruthanzeel Academy. All rights reserved.</span></div>
+        <div class="footer-legal-links">
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms &amp; Conditions</a>
+          <a href="sitemap.xml" data-i18n="footer.sitemap">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

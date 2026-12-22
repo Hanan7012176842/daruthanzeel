@@ -1,0 +1,8 @@
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw unmuted video (replaced by silent images/sports-day.mp4)
+images/VID-20261203-WA0087.mp4

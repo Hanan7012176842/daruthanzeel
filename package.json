@@ -1,0 +1,17 @@
+{
+  "name": "daruthanzeel-institutional-website",
+  "version": "1.0.0",
+  "description": "Modern, professional, clean, elegant and fully responsive institutional educational website.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "institution",
+    "education",
+    "academy",
+    "school",
+    "website"
+  ],
+  "author": "",
+  "license": "ISC"
+}

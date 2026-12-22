@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" role="img" aria-label="Athletics Track">
+    <rect width="600" height="400" fill="#b45309"/>
+    <path d="M-50 400 C 150 100, 450 100, 650 400" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.4"/>
+    <path d="M-50 450 C 150 150, 450 150, 650 450" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.4"/>
+    <circle cx="300" cy="140" r="35" fill="#fbbf24"/>
+    <text x="50" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" fill="#ffffff">TRACK &amp; FIELD ATHLETICS</text>
+    <text x="50" y="370" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#fef3c7">Standard Running Track, Long Jump &amp; Fitness</text>
+  </svg>

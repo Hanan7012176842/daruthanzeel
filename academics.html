@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <title>Academics &amp; Schedule | Daruthanzeel Academy</title>
+  <meta name="description" content="Explore class offerings, course timings, academic curriculum, subjects, and schedules at Daruthanzeel Academy.">
+
+    <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <link rel="canonical" href="academics.html">
+</head>
+<body>
+
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link" data-i18n="nav.skip">Skip to main content</a>
+
+  <!-- Primary Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo & Brand -->
+      <a href="index.html" class="brand-logo" aria-label="Daruthanzeel Academy Home">
+        <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img" width="52" height="48">
+        <img src="assets/images/logo-wordmark.png" alt="Daruthanzeel Academy" class="brand-wordmark-img" width="188" height="36">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li class="nav-item"><a href="academics.html" class="nav-link active" data-i18n="nav.academics">Academics</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="activities.html" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="nav.activities">Activities</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="dropdown-menu" role="menu">
+              <a href="activities.html#sports" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.sports">Sports &amp; Athletics</span>
+              </a>
+              <a href="activities.html#arts" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.arts">Arts &amp; Culture</span>
+              </a>
+              <a href="activities.html#extracurricular" class="dropdown-item" role="menuitem">
+                <span data-i18n="nav.extracurricular">Extracurricular</span>
+              </a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="header-cta">
+          <!-- Desktop Language Switcher -->
+          <div class="lang-switcher" role="group" aria-label="Language Selector">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="ml" aria-pressed="false">മലയാളം</button>
+          </div>
+
+          <a href="https://wa.me/919633712338?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Daruthanzeel%20Academy%2C%20Kulangarapeedika." class="btn btn-gold btn-sm" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="nav.inquire">Inquire Now</span>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Mobile Right Controls (Language Switcher + Hamburger) -->
+      <div class="header-mobile-right">
+        <div class="lang-switcher lang-switcher-sm" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ml" aria-pressed="false">മലയാളം</button>
+        </div>
+        <button class="mobile-toggle" id="mobileNavToggle" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img" width="40" height="37">
+        <img src="assets/images/logo-wordmark-light.png" alt="Daruthanzeel Academy" class="brand-wordmark-img" width="140" height="27">
+      </div>
+      <button class="drawer-close" id="mobileNavClose" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <!-- Drawer Language Switcher -->
+      <div class="drawer-lang-selector">
+        <div class="drawer-lang-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span data-i18n="nav.lang_label">Language:</span>
+        </div>
+        <div class="lang-switcher" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ml">മലയാളം</button>
+        </div>
+      </div>
+
+      <a href="index.html" class="drawer-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="drawer-link" data-i18n="nav.about">About Us</a>
+      <a href="academics.html" class="drawer-link active" data-i18n="nav.academics">Academics</a>
+      <div>
+        <button class="drawer-submenu-toggle" aria-expanded="false">
+          <span data-i18n="nav.activities">Activities</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="drawer-submenu">
+          <a href="activities.html#sports" class="drawer-sublink" data-i18n="nav.sports">Sports &amp; Athletics</a>
+          <a href="activities.html#arts" class="drawer-sublink" data-i18n="nav.arts">Arts &amp; Culture</a>
+          <a href="activities.html#extracurricular" class="drawer-sublink" data-i18n="nav.extracurricular">Extracurricular</a>
+        </div>
+      </div>
+      <a href="gallery.html" class="drawer-link" data-i18n="nav.gallery">Photo Gallery</a>
+      <a href="contact.html" class="drawer-link" data-i18n="nav.contact">Contact Us</a>
+    </div>
+    <div class="drawer-footer">
+      <a href="https://wa.me/919633712338?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20at%20Daruthanzeel%20Academy%2C%20Kulangarapeedika." class="btn btn-gold btn-full" target="_blank" rel="noopener noreferrer"><span data-i18n="nav.inquire_full">Inquire Now</span></a>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+
+    <!-- Inner Hero -->
+    <section class="inner-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span data-i18n="nav.academics">Academics</span>
+        </div>
+        <h1 data-i18n="academics.hero.title">Academic Programs &amp; Schedule</h1>
+        <p data-i18n="academics.hero.desc">A rigorous, stimulating curriculum that balances deep conceptual mastery with moral grounding.</p>
+      </div>
+    </section>
+
+    <!-- Classes / Courses Overview -->
+    <section class="section-padding bg-white" id="curriculum">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag tag-navy" data-i18n="academics.curriculum.tag">Curriculum Framework</span>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);" data-i18n="academics.curriculum.title">Courses &amp; Class Divisions</h2>
+          <p class="section-subtitle" data-i18n="academics.curriculum.subtitle">
+            Structured educational pathways tailored to different age groups and development milestones.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.51 PM.jpeg" alt="Primary Wing Activity-Based Learning at Daruthanzeel Academy" loading="lazy">
+              <span class="card-tag">Primary Madrasa</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Foundational &amp; Primary Wing</h4>
+              <p>Systematic Quranic recitation, Arabic literacy, Akhlaq (moral character), and joyful activity-based learning for young learners.</p>
+              <ul style="font-size: var(--text-sm); color: var(--color-slate-600); line-height: 1.8; margin-top: var(--space-3);">
+                <li>&bull; <span>Quranic recitation &amp; Arabic fundamentals</span></li>
+                <li>&bull; <span>Moral stories &amp; interactive art</span></li>
+                <li>&bull; <span>Supportive classroom mentoring</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-media">
+              <img src="arts/photo_6116326952323977197_y.jpg" alt="Al-Falah Program at Daruthanzeel Academy" loading="lazy">
+              <span class="card-tag">Al-Falah Program</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">Al-Falah Program</h4>
+              <p>A dedicated educational and character-building program under Daruthanzeel Academy blending contemporary methodologies with Islamic values.</p>
+              <ul style="font-size: var(--text-sm); color: var(--color-slate-600); line-height: 1.8; margin-top: var(--space-3);">
+                <li>&bull; <span>Structured Wisdom Education Board syllabus</span></li>
+                <li>&bull; <span>Practical character &amp; civic training</span></li>
+                <li>&bull; <span>Regular parent-teacher engagement</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-media">
+              <img src="images/WhatsApp Image 2026-12-11 at 11.38.40 PM.jpeg" alt="WiSE Scholarship and Book Talk Excellence" loading="lazy">
+              <span class="card-tag">WiSE &amp; Book Talk</span>
+            </div>
+            <div class="card-body">
+              <h4 style="font-size: 1.3rem;">WiSE Scholarship &amp; Book Talk</h4>
+              <p>Focused coaching for Wisdom Scholarship Examination (WiSE), Book Talk 2026 literary competitions, and confident public speaking.</p>
+              <ul style="font-size: var(--text-sm); color: var(--color-slate-600); line-height: 1.8; margin-top: var(--space-3);">
+                <li>&bull; <span>WiSE Scholarship exam mentorship</span></li>
+                <li>&bull; <span>Book Talk &amp; reading culture guidance</span></li>
+                <li>&bull; <span>Hadiya Balasanganam stage opportunities</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Timings, Subjects & Details (Desktop Table + Mobile Cards) -->
+    <section class="section-padding bg-slate" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Class Information</span>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);">Academic Timings &amp; Subjects</h2>
+          <p class="section-subtitle">
+            Transparent view of daily instructional schedules, subject breakdowns, and session details.
+          </p>
+        </div>
+
+        <!-- 1. Desktop Responsive Table View -->
+        <div class="schedule-table-wrap">
+          <table class="schedule-table" aria-label="Class Timings and Subjects">
+            <thead>
+              <tr>
+                <th scope="col">Class / Level</th>
+                <th scope="col">Daily Timing</th>
+                <th scope="col">Core Subjects</th>
+                <th scope="col">Curriculum Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Primary Section (Grade 1 - 5)</strong></td>
+                <td><span class="badge-timing">Morning Session</span></td>
+                <td>Quran Recitation, Arabic Literacy, Aqeedah, Akhlaq (Moral Values) &amp; Stories</td>
+                <td>Activity-based learning with interactive visual resources, storytelling, and joyful foundational guidance.</td>
+              </tr>
+              <tr>
+                <td><strong>Middle Section (Grade 6 - 8)</strong></td>
+                <td><span class="badge-timing">Morning Session</span></td>
+                <td>Tajweed, Fiqh, Islamic History, Arabic Grammar, Hadith &amp; Character Education</td>
+                <td>Structured Wisdom Education Board syllabus with weekly assessments, Book Talk prep, and creative projects.</td>
+              </tr>
+              <tr>
+                <td><strong>Secondary Section (Grade 9 - 10)</strong></td>
+                <td><span class="badge-timing">Morning Session</span></td>
+                <td>Advanced Quranic Studies, Comparative Ethics, Islamic Jurisprudence &amp; Leadership</td>
+                <td>Wisdom Board certification preparation, WiSE Scholarship mentoring, and public speaking training.</td>
+              </tr>
+              <tr>
+                <td><strong>Al-Falah Program</strong></td>
+                <td><span class="badge-timing">Special Track</span></td>
+                <td>Moral Upliftment, Practical Ibadah, Civic Consciousness &amp; Youth Mentoring</td>
+                <td>Dedicated value-enrichment program at Daruthanzeel Academy nurturing balanced character and social responsibility.</td>
+              </tr>
+              <tr>
+                <td><strong>WiSE &amp; Literary Wing</strong></td>
+                <td><span class="badge-timing">Weekend / Special</span></td>
+                <td>WiSE Scholarship Exam Prep, Book Talk, Elocution &amp; Essay Writing</td>
+                <td>Targeted academic coaching leading students to district and state honors in Wisdom Education Board events.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 2. Mobile Alternative Cards (Eliminates horizontal scrolling on mobile screens) -->
+        <div class="mobile-schedule-cards">
+          <div class="class-schedule-card">
+            <div class="class-card-header">
+              <h4>Primary Section (Grades 1 - 5)</h4>
+              <span class="badge-timing">Morning Session</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Subjects:</span>
+              <span class="class-detail-value">Quran Recitation, Arabic Literacy, Aqeedah, Akhlaq &amp; Moral Stories</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Details:</span>
+              <span class="class-detail-value">Interactive pedagogy with activity-based learning and joyful foundational mentorship.</span>
+            </div>
+          </div>
+
+          <div class="class-schedule-card">
+            <div class="class-card-header">
+              <h4>Middle Section (Grades 6 - 8)</h4>
+              <span class="badge-timing">Morning Session</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Subjects:</span>
+              <span class="class-detail-value">Tajweed, Fiqh, Islamic History, Arabic Grammar &amp; Hadith</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Details:</span>
+              <span class="class-detail-value">Structured Wisdom Education Board syllabus with weekly assessments and Book Talk prep.</span>
+            </div>
+          </div>
+
+          <div class="class-schedule-card">
+            <div class="class-card-header">
+              <h4>Secondary Section (Grades 9 - 10)</h4>
+              <span class="badge-timing">Morning Session</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Subjects:</span>
+              <span class="class-detail-value">Advanced Quranic Studies, Ethics, Islamic Jurisprudence &amp; Leadership</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Details:</span>
+              <span class="class-detail-value">Board examination preparation, WiSE Scholarship mentoring, and elocution training.</span>
+            </div>
+          </div>
+
+          <div class="class-schedule-card">
+            <div class="class-card-header">
+              <h4>Al-Falah Program</h4>
+              <span class="badge-timing">Special Track</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Focus:</span>
+              <span class="class-detail-value">Moral Upliftment, Practical Ibadah, Civic Consciousness &amp; Youth Mentoring</span>
+            </div>
+            <div class="class-detail-row">
+              <span class="class-detail-label">Details:</span>
+              <span class="class-detail-value">Specialized learning program at Daruthanzeel Academy welcoming learners every session.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty & Teaching Leadership Showcase -->
+    <section class="section-padding bg-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag tag-navy">Faculty Leadership</span>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2rem, 3vw, 2.5rem);">Dedicated Educators &amp; Mentors</h2>
+          <p class="section-subtitle">
+            Our experienced educators combine authentic Islamic scholarship with warm, student-centric pedagogy.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-body" style="text-align: center;">
+              <div class="principal-avatar" style="width: 110px; height: 110px; margin-bottom: var(--space-4);">
+                <img src="images/8.jpeg" alt="Daruthanzeel Academy Academic Leadership">
+              </div>
+              <h4 style="margin-bottom: 2px;">Madrasa Directorate</h4>
+              <div class="principal-role" style="margin-bottom: var(--space-3);">Academic Supervision &amp; Curriculum</div>
+              <p style="font-size: var(--text-sm); color: var(--color-slate-600);">Guiding Wisdom Education Board syllabus alignment, teacher training, and annual academic planning.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body" style="text-align: center;">
+              <div class="principal-avatar" style="width: 110px; height: 110px; margin-bottom: var(--space-4);">
+                <img src="images/WhatsApp Image 2026-12-11 at 11.38.40 PM.jpeg" alt="WiSE Scholarship Mentorship">
+              </div>
+              <h4 style="margin-bottom: 2px;">WiSE &amp; Book Talk Mentors</h4>
+              <div class="principal-role" style="margin-bottom: var(--space-3);">Scholarship &amp; Literary Wing</div>
+              <p style="font-size: var(--text-sm); color: var(--color-slate-600);">Dedicated coaching for WiSE Scholarship examinations, Book Talk competitions, and stage confidence.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body" style="text-align: center;">
+              <div class="principal-avatar" style="width: 110px; height: 110px; margin-bottom: var(--space-4);">
+                <img src="images/1.jpeg" alt="Student Welfare and Al-Falah Program Faculty">
+              </div>
+              <h4 style="margin-bottom: 2px;">Al-Falah &amp; Student Care Team</h4>
+              <div class="principal-role" style="margin-bottom: var(--space-3);">Character &amp; Parent Partnership</div>
+              <p style="font-size: var(--text-sm); color: var(--color-slate-600);">Supporting student wellbeing, parent conferences, Hadiya Balasanganam, and value-driven mentoring.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: var(--space-4);" aria-label="Daruthanzeel Academy Home">
+            <img src="assets/images/logo-emblem.png" alt="Daruthanzeel Academy Emblem" class="brand-emblem-img" width="52" height="48">
+            <img src="assets/images/logo-wordmark-light.png" alt="Daruthanzeel Academy" class="brand-wordmark-img" width="188" height="36">
+          </a>
+          <p class="footer-desc" data-i18n="footer.about_desc">Daruthanzeel Academy delivers inspiring education blending academic excellence with character development.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.quick_links">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">&rarr; <span data-i18n="nav.home">Home</span></a></li>
+            <li><a href="about.html">&rarr; <span data-i18n="nav.about">About</span></a></li>
+            <li><a href="academics.html">&rarr; <span data-i18n="nav.academics">Academics</span></a></li>
+            <li><a href="activities.html">&rarr; <span data-i18n="nav.activities">Activities</span></a></li>
+            <li><a href="gallery.html">&rarr; <span data-i18n="nav.gallery">Gallery</span></a></li>
+            <li><a href="contact.html">&rarr; <span data-i18n="nav.contact">Contact</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.academic_wings">Academic Wings</h4>
+          <ul class="footer-links">
+            <li><a href="academics.html#curriculum">&rarr; <span data-i18n="footer.primary_wing">Primary Wing (Grades 1 - 5)</span></a></li>
+            <li><a href="academics.html#curriculum">&rarr; <span data-i18n="footer.middle_wing">Middle Wing (Grades 6 - 8)</span></a></li>
+            <li><a href="academics.html#curriculum">&rarr; <span data-i18n="footer.secondary_wing">Secondary Wing (Grades 9 - 12)</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact_title">Contact</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <a href="https://www.google.com/maps/search/?api=1&query=Daruthanzeel+Academy+Kulangarapeedika+Kozhikode+South+Kerala+673002" target="_blank" rel="noopener noreferrer">Kulangarapeedika, Kozhikode South, Kerala &mdash; 673002</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+919633712338">+91 96337 12338 (WhatsApp &amp; Office)</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:office@daruthanzeel.in">office@daruthanzeel.in</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>&copy; 2026 <span data-i18n="footer.rights">Daruthanzeel Academy. All rights reserved.</span></div>
+        <div class="footer-legal-links">
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms &amp; Conditions</a>
+          <a href="sitemap.xml" data-i18n="footer.sitemap">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

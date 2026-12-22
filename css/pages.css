@@ -1,0 +1,882 @@
+/**
+ * Page-Specific Layout Styles (Premium Institutional Theme)
+ * Home, About, Academics, Activities, Gallery, Contact
+ */
+
+/* ==========================================================================
+   1. HOME PAGE STYLES — EDITORIAL & DOCUMENTARY CAMPUS LAYOUT
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background-color: var(--color-sand-50);
+  background-image:
+    radial-gradient(circle at 90% 10%, rgba(0, 88, 110, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(184, 74, 50, 0.05) 0%, transparent 45%);
+  color: var(--color-slate-900);
+  padding: clamp(3rem, 6vw, 5rem) 0 clamp(3.5rem, 6vw, 5.5rem) 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-sand-200);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 992px) {
+  .hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-12);
+  }
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-brand-teal-light);
+  border: 1px solid rgba(0, 88, 110, 0.22);
+  color: var(--color-brand-teal-dark);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.95rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-5);
+}
+
+.hero-title {
+  color: var(--color-slate-900);
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+  font-weight: 700;
+  line-height: 1.16;
+  margin-bottom: var(--space-5);
+  letter-spacing: -0.015em;
+}
+
+.hero-title .text-gold {
+  color: var(--color-brand-terracotta);
+  font-style: italic;
+}
+
+.hero-lead {
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  color: var(--color-slate-600);
+  margin-bottom: var(--space-6);
+  line-height: 1.75;
+}
+
+.hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  padding: var(--space-4) 0;
+  margin-bottom: var(--space-6);
+  border-top: 1px solid var(--color-sand-200);
+  border-bottom: 1px solid var(--color-sand-200);
+  font-size: var(--text-sm);
+  color: var(--color-slate-700);
+}
+
+.hero-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.hero-meta-item svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-brand-terracotta);
+  flex-shrink: 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* Documentary Photo Collage on Hero Right */
+.hero-visual {
+  position: relative;
+}
+
+.hero-photo-mosaic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.hero-photo-main {
+  grid-column: 1 / -1;
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-sand-300);
+  box-shadow: var(--shadow-lg);
+  background-color: var(--color-white);
+}
+
+.hero-photo-main img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-photo-caption {
+  padding: 0.75rem 1rem;
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-sand-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.8rem;
+  color: var(--color-slate-700);
+  font-weight: 600;
+}
+
+.hero-photo-caption span.tag-pill {
+  background-color: var(--color-gold-100);
+  color: var(--color-brand-accent);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.hero-photo-sub {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-sand-300);
+  box-shadow: var(--shadow-md);
+  background-color: var(--color-white);
+}
+
+.hero-photo-sub img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-photo-sub-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.5rem 0.75rem;
+  background: linear-gradient(transparent, rgba(16, 26, 33, 0.85));
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Highlights Strip below Hero */
+.stats-ribbon {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-sand-200);
+  border-left: 4px solid var(--color-brand-terracotta);
+  margin-top: var(--space-8);
+  position: relative;
+  z-index: 10;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-item {
+  padding: 1.35rem var(--space-4);
+  text-align: left;
+  position: relative;
+  border-right: 1px solid var(--color-sand-200);
+  border-bottom: 1px solid var(--color-sand-200);
+}
+
+@media (min-width: 768px) {
+  .stat-item {
+    border-bottom: none;
+  }
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-num {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-navy-900);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.stat-num.gold {
+  color: var(--color-brand-terracotta);
+}
+
+.stat-title {
+  font-size: 0.78rem;
+  color: var(--color-slate-600);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+/* Vision / Mission Split Section */
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .vision-mission-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.vm-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-sand-200);
+  border-top: 4px solid var(--color-brand-terracotta);
+  border-radius: var(--radius-xl);
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
+  position: relative;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.vm-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.vm-card.highlight {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  border: 1px solid var(--color-navy-800);
+  border-top: 4px solid var(--color-brand-terracotta);
+}
+
+.vm-card.highlight h3 {
+  color: var(--color-white);
+}
+
+.vm-card.highlight p {
+  color: var(--color-sand-100);
+}
+
+/* CTA Bar */
+.cta-banner {
+  background-color: var(--color-navy-900);
+  background-image: linear-gradient(135deg, var(--color-navy-950) 0%, var(--color-navy-900) 100%);
+  color: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: clamp(2.5rem, 5vw, 4rem);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  border: 1px solid var(--color-navy-800);
+  border-bottom: 4px solid var(--color-brand-terracotta);
+  box-shadow: var(--shadow-xl);
+}
+
+.cta-banner h2 {
+  color: var(--color-white);
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  margin-bottom: var(--space-3);
+}
+
+.cta-banner p {
+  color: var(--color-slate-200);
+  max-width: 640px;
+  margin: 0 auto var(--space-8) auto;
+  font-size: var(--text-lg);
+  line-height: 1.7;
+}
+
+.cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+/* ==========================================================================
+   2. ABOUT PAGE STYLES
+   ========================================================================== */
+.about-history-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .about-history-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
+
+.history-card-stack {
+  position: relative;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+  border: 2px solid var(--color-gold-400);
+}
+
+.history-card-stack img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.principal-message-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-top: 4px solid var(--color-gold-400);
+  border-radius: var(--radius-2xl);
+  padding: clamp(2rem, 4vw, 3.5rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 992px) {
+  .principal-message-card {
+    grid-template-columns: 260px 1fr;
+  }
+}
+
+.principal-portrait {
+  text-align: center;
+}
+
+.principal-avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: var(--radius-full);
+  margin: 0 auto var(--space-4) auto;
+  border: 3px solid var(--color-gold-400);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  position: relative;
+}
+
+.principal-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.principal-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  color: var(--color-navy-900);
+}
+
+.principal-role {
+  font-size: var(--text-xs);
+  color: var(--color-gold-600);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.quote-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--color-gold-400);
+  margin-bottom: var(--space-3);
+  opacity: 0.75;
+}
+
+.message-text {
+  font-size: var(--text-lg);
+  color: var(--color-slate-700);
+  line-height: 1.8;
+  font-style: italic;
+  font-family: var(--font-serif);
+  margin-bottom: var(--space-4);
+}
+
+/* Objectives Grid */
+.objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-6);
+}
+
+.objective-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  transition: all var(--transition-fast);
+}
+
+.objective-item:hover {
+  border-color: var(--color-gold-300);
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-3px);
+}
+
+.obj-number {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-gold-500);
+  background-color: var(--color-gold-50);
+  border: 1px solid var(--color-gold-200);
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   3. ACADEMICS PAGE STYLES (RESPONSIVE SCHEDULE & COURSES)
+   ========================================================================== */
+.schedule-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-slate-200);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-8);
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+}
+
+.schedule-table th {
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  padding: var(--space-4) var(--space-5);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--color-gold-400);
+}
+
+.schedule-table td {
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-slate-200);
+  color: var(--color-slate-700);
+  vertical-align: middle;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+  background-color: var(--color-slate-50);
+}
+
+.schedule-table tbody tr:hover {
+  background-color: var(--color-gold-50);
+}
+
+.badge-timing {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0.35rem 0.75rem;
+  background-color: var(--color-gold-50);
+  color: var(--color-gold-600);
+  border: 1px solid var(--color-gold-200);
+  font-weight: 700;
+  font-size: var(--text-xs);
+  border-radius: var(--radius-full);
+}
+
+/* Mobile Alternative Card Schedule */
+.mobile-schedule-cards {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .schedule-table-wrap {
+    display: none;
+  }
+  .mobile-schedule-cards {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+}
+
+.class-schedule-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-left: 4px solid var(--color-gold-400);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.class-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-slate-200);
+}
+
+.class-card-header h4 {
+  margin-bottom: 0;
+  color: var(--color-navy-900);
+  font-size: var(--text-base);
+}
+
+.class-detail-row {
+  display: flex;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.class-detail-label {
+  width: 90px;
+  font-weight: 700;
+  color: var(--color-slate-500);
+  flex-shrink: 0;
+}
+
+.class-detail-value {
+  color: var(--color-slate-800);
+  flex: 1;
+}
+
+/* ==========================================================================
+   4. ACTIVITIES PAGE STYLES
+   ========================================================================== */
+.activity-subnav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-10);
+  flex-wrap: wrap;
+}
+
+.activity-subnav-btn {
+  padding: var(--space-2) var(--space-5);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--color-slate-600);
+  background-color: var(--color-white);
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-slate-200);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.activity-subnav-btn:hover,
+.activity-subnav-btn.active {
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  border-color: var(--color-gold-400);
+  box-shadow: var(--shadow-sm);
+}
+
+.activity-section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--color-slate-200);
+}
+
+.activity-section-title svg {
+  width: 32px;
+  height: 32px;
+  color: var(--color-gold-500);
+}
+
+/* ==========================================================================
+   5. GALLERY PAGE STYLES
+   ========================================================================== */
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-10);
+}
+
+.filter-btn {
+  padding: 0.6rem 1.4rem;
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-slate-700);
+  background-color: var(--color-slate-100);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filter-btn:hover {
+  background-color: var(--color-gold-50);
+  color: var(--color-gold-600);
+  border-color: var(--color-gold-300);
+}
+
+.filter-btn.active {
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  border-color: var(--color-gold-400);
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: var(--space-6);
+}
+
+.gallery-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: var(--color-slate-100);
+  aspect-ratio: 4 / 3;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-slate-200);
+  transition: all var(--transition-base);
+}
+
+.gallery-card.is-hidden {
+  display: none;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-smooth);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(5, 14, 26, 0.9) 0%, rgba(5, 14, 26, 0.25) 60%, transparent 100%);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-5);
+  transition: opacity var(--transition-base);
+}
+
+.gallery-card:hover .gallery-overlay,
+.gallery-card:focus-visible .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-category-badge {
+  display: inline-block;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--color-gold-300);
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-1);
+}
+
+.gallery-title {
+  color: var(--color-white);
+  font-size: var(--text-base);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Shared Sports & Event Video Showcase Card */
+.video-showcase-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-sand-200);
+  border-top: 4px solid var(--color-brand-terracotta);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-top: var(--space-8);
+}
+
+@media (min-width: 900px) {
+  .video-showcase-card {
+    grid-template-columns: 1.45fr 1fr;
+    align-items: stretch;
+  }
+}
+
+.video-showcase-media {
+  background-color: var(--color-navy-950);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-showcase-media video {
+  width: 100%;
+  height: 100%;
+  max-height: 440px;
+  display: block;
+  object-fit: contain;
+  background-color: var(--color-navy-950);
+}
+
+.video-showcase-body {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+/* ==========================================================================
+   6. CONTACT PAGE STYLES
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1.25fr;
+    gap: var(--space-12);
+  }
+}
+
+.contact-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.contact-card {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.contact-card:hover {
+  border-color: var(--color-gold-300);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-card-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-navy-50);
+  color: var(--color-navy-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid var(--color-navy-100);
+}
+
+.contact-card-icon.whatsapp {
+  background-color: #ecfdf5;
+  color: #059669;
+  border-color: #a7f3d0;
+}
+
+.contact-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-card-content h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-1);
+}
+
+.contact-card-content p {
+  color: var(--color-slate-600);
+  font-size: var(--text-sm);
+  margin-bottom: 0;
+}
+
+.contact-form-container {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-top: 4px solid var(--color-gold-400);
+  border-radius: var(--radius-2xl);
+  padding: clamp(2rem, 4vw, 3rem);
+  box-shadow: var(--shadow-md);
+}
+
+.map-placeholder-card {
+  width: 100%;
+  height: 320px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-slate-200);
+  overflow: hidden;
+  position: relative;
+  background-color: var(--color-slate-100);
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%" role="img" aria-label="Academic Seminars">
+    <rect width="600" height="400" fill="#312e81"/>
+    <rect x="140" y="80" width="320" height="180" rx="10" fill="#ffffff"/>
+    <polygon points="275,135 355,170 275,205" fill="#4338ca"/>
+    <text x="50" y="340" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" fill="#ffffff">SEMINARS &amp; WORKSHOPS</text>
+    <text x="50" y="370" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#e0e7ff">Guest Lectures, Career Guidance &amp; Leadership</text>
+  </svg>
