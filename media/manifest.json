@@ -1,0 +1,37 @@
+{
+  "sports-day": {
+    "direct": "images/sports-day.mp4",
+    "mime": "video/mp4",
+    "size": 12398027,
+    "parts": [
+      "media/sports-day/part_00.bin",
+      "media/sports-day/part_01.bin",
+      "media/sports-day/part_02.bin"
+    ]
+  },
+  "sargavasantham": {
+    "direct": "images/sargavasantham.mp4",
+    "mime": "video/mp4",
+    "size": 12193489,
+    "parts": [
+      "media/sargavasantham/part_00.bin",
+      "media/sargavasantham/part_01.bin",
+      "media/sargavasantham/part_02.bin"
+    ]
+  },
+  "al-falah-video": {
+    "direct": "images/al falah video.mp4",
+    "mime": "video/mp4",
+    "size": 41522170,
+    "parts": [
+      "media/al-falah-video/part_00.bin",
+      "media/al-falah-video/part_01.bin",
+      "media/al-falah-video/part_02.bin",
+      "media/al-falah-video/part_03.bin",
+      "media/al-falah-video/part_04.bin",
+      "media/al-falah-video/part_05.bin",
+      "media/al-falah-video/part_06.bin",
+      "media/al-falah-video/part_07.bin"
+    ]
+  }
+}

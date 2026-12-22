@@ -18,13 +18,15 @@ const INSTITUTION_CONFIG = {
   // Contact Information
   phone: "+91 96337 12338",
   phoneRaw: "+919633712338",
+  phoneSecondary: "+91 85473 23257 (Call Only)",
+  phoneSecondaryRaw: "+918547323257",
   whatsapp: "+91 96337 12338",
   whatsappRaw: "919633712338",
   email: "office@daruthanzeel.in",
   admissionEmail: "admissions@daruthanzeel.in",
   address: "Kulangarapeedika, Kozhikode South, Kerala — 673002",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Daruthanzeel+Academy+Kulangarapeedika+Kozhikode+South+Kerala+673002",
-  officeHours: "Sunday – Friday: 7:00 AM – 4:30 PM",
+  officeHours: "Daily Madrasa (Mon–Fri): Morning 6:30–8:00 AM | Evening 4:30–6:00 PM | Sunday: 6:30 AM – 11:30 AM",
 
   // Core Philosophy
   vision: "Transforming student perspectives and character in harmony with Islamic values, nurturing intellectual growth and directing creative talents toward goodness.",

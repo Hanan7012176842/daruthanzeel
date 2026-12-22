@@ -17,9 +17,9 @@
       "nav.about": "About",
       "nav.academics": "Academics",
       "nav.activities": "Activities",
-      "nav.sports": "WiSE & Campus Assembly",
-      "nav.arts": "Book Talk & Arts",
-      "nav.extracurricular": "Al-Falah Program & Events",
+      "nav.sports": "Sport (Video)",
+      "nav.arts": "Arts & Sargavasantham (Video)",
+      "nav.extracurricular": "Tour & Al-Falah Program",
       "nav.gallery": "Gallery",
       "nav.contact": "Contact",
       "nav.inquire": "Inquire Now",
@@ -52,7 +52,7 @@
       // Index Stats / Highlights
       "index.stats.distinction": "Wisdom Education Board Affiliated",
       "index.stats.ratio": "Al-Falah Program & Madrasa Wing",
-      "index.stats.activities": "WiSE Scholarship & Book Talk",
+      "index.stats.activities": "WiSE, Book Talk & Sargavasantham",
       "index.stats.legacy": "Kulangarapeedika, Kozhikode",
 
       // Index About Section
@@ -167,8 +167,8 @@
       "academics.admissions.subtitle": "We welcome students from all backgrounds who demonstrate a genuine desire for learning and positive character.",
 
       // Activities Page
-      "activities.hero.title": "WiSE, Book Talk & Student Programs",
-      "activities.hero.desc": "Explore WiSE Scholarship mentoring, Book Talk 2026 wins, Hadiya Balasanganam, Al-Falah Program, and creative student activities.",
+      "activities.hero.title": "Sport, Arts, Study Tour & Al-Falah",
+      "activities.hero.desc": "Watch full Sport and Arts (Sargavasantham) videos, explore our Study Tour gallery, and view the Al-Falah Program video.",
       "activities.sports.tag": "Athletic Excellence",
       "activities.sports.title": "Sports & Physical Education",
       "activities.sports.desc": "Physical fitness, discipline, resilience, and team spirit are integral to every student's daily campus life.",
@@ -227,7 +227,7 @@
       "contact.info.phone_title": "Telephone & WhatsApp",
       "contact.info.email_title": "Email Support",
       "contact.info.hours_title": "Administrative Hours",
-      "contact.info.hours_desc": "Monday – Saturday: 8:30 AM – 4:30 PM",
+      "contact.info.hours_desc": "Daily Madrasa — Mon–Fri: Morning 6:30–8:00 AM & Evening 4:30–6:00 PM | Sunday: 6:30 AM – 11:30 AM",
 
       // Footer
       "footer.about_title": "Daruthanzeel Academy",
@@ -251,9 +251,9 @@
       "nav.about": "ഞങ്ങളെക്കുറിച്ച്",
       "nav.academics": "അക്കാദമിക്സ്",
       "nav.activities": "പ്രവർത്തനങ്ങൾ",
-      "nav.sports": "WiSE & ക്യാമ്പസ് അസംബ്ലി",
-      "nav.arts": "ബുക്ക് ടോക്ക് & കല",
-      "nav.extracurricular": "അൽ ഫലാഹ് & പരിപാടികൾ",
+      "nav.sports": "സ്പോർട്സ് (വീഡിയോ)",
+      "nav.arts": "ആർട്സ് & സർഗ്ഗവസന്തം (വീഡിയോ)",
+      "nav.extracurricular": "ടൂർ & അൽ ഫലാഹ് പ്രോഗ്രാം",
       "nav.gallery": "ഗ്യാലറി",
       "nav.contact": "ബന്ധപ്പെടുക",
       "nav.inquire": "അഡ്മിഷൻ അന്വേഷണം",
@@ -286,7 +286,7 @@
       // Index Stats
       "index.stats.distinction": "വിസ്ഡം എഡ്യൂക്കേഷൻ ബോർഡ് അഫിലിയേഷൻ",
       "index.stats.ratio": "അൽ ഫലാഹ് പ്രോഗ്രാം & മദ്റസ",
-      "index.stats.activities": "WiSE സ്കോളർഷിപ്പ് & ബുക്ക് ടോക്ക്",
+      "index.stats.activities": "WiSE, ബുക്ക് ടോക്ക് & സർഗ്ഗവസന്തം",
       "index.stats.legacy": "കുളങ്ങരപ്പീടിക, കോഴിക്കോട് സൗത്ത്",
 
       // Index About Section
@@ -401,8 +401,8 @@
       "academics.admissions.subtitle": "പഠനതൽപരതയും സൽസ്വഭാവവുമുള്ള എല്ലാ വിദ്യാർത്ഥികൾക്കും പ്രവേശനാവസരം.",
 
       // Activities Page
-      "activities.hero.title": "WiSE, ബുക്ക് ടോക്ക് & വിദ്യാർത്ഥി പ്രവർത്തനങ്ങൾ",
-      "activities.hero.desc": "WiSE സ്കോളർഷിപ്പ്, ബുക്ക് ടോക്ക് 2026, ഹദീയ ബാലസംഗമം, അൽ ഫലാഹ് പ്രോഗ്രാം, വിദ്യാർത്ഥി കലാ-സാഹിത്യ വേദികൾ എന്നിവ അറിയുക.",
+      "activities.hero.title": "സ്പോർട്സ്, ആർട്സ്, ടൂർ & അൽ ഫലാഹ്",
+      "activities.hero.desc": "സ്പോർട്സ് വീഡിയോ, സർഗ്ഗവസന്തം ആർട്സ് വീഡിയോ, സ്റ്റഡി ടൂർ ഫോട്ടോ, അൽ ഫലാഹ് പ്രോഗ്രാം വീഡിയോ എന്നിവ കാണുക.",
       "activities.sports.tag": "കായിക രംഗം",
       "activities.sports.title": "കായിക വിദ്യാഭ്യാസം & ഗെയിംസ്",
       "activities.sports.desc": "ശാരീരികക്ഷമതയും ആരോഗ്യവും സഹകരണ മനോഭാവവും ഓരോ വിദ്യാർത്ഥിയുടെയും ക്യാമ്പസ് ജീവിതത്തിന്റെ ഭാഗമാണ്.",
@@ -461,7 +461,7 @@
       "contact.info.phone_title": "ഫോൺ & വാട്സാപ്പ്",
       "contact.info.email_title": "ഇമെയിൽ വിലാസം",
       "contact.info.hours_title": "ഓഫീസ് സമയം",
-      "contact.info.hours_desc": "തിങ്കൾ – ശനി: രാവിലെ 8:30 മുതൽ വൈകുന്നേരം 4:30 വരെ",
+      "contact.info.hours_desc": "ദൈനംദിന മദ്റസ — തിങ്കൾ–വെള്ളി: രാവിലെ 6:30–8:00 & വൈകുന്നേരം 4:30–6:00 | ഞായർ: രാവിലെ 6:30–11:30",
 
       // Footer
       "footer.about_title": "ദാറുത്തൻസീൽ അക്കാദമി",

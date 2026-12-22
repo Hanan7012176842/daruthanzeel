@@ -4,5 +4,8 @@ node_modules/
 Thumbs.db
 *.log
 
-# Raw unmuted video (replaced by silent images/sports-day.mp4)
+# Oversized raw video files (served locally when present; chunked via media/ for GitHub Pages)
 images/VID-20261203-WA0087.mp4
+images/sports-day.mp4
+images/sargavasantham.mp4
+images/al falah video.mp4

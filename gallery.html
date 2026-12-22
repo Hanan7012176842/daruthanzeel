@@ -171,6 +171,15 @@
         <!-- Responsive Gallery Grid (Real Daruthanzeel Academy Photos) -->
         <div class="gallery-grid" id="galleryGrid">
 
+          <!-- Study Tour Photo -->
+          <div class="gallery-card" data-category="students" tabindex="0" role="button" aria-label="Annual Study Tour Group Photo">
+            <img src="images/tour.jpeg" alt="Daruthanzeel Academy Annual Study Tour Group Photo" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-category-badge">Study Tour</span>
+              <div class="gallery-title">Annual Student Study Tour — Daruthanzeel Academy</div>
+            </div>
+          </div>
+
           <!-- WiSE Scholarship 2026 & Book Talk 2026 Highlights -->
           <div class="gallery-card" data-category="awards" tabindex="0" role="button" aria-label="WiSE Scholarship 2026 Award">
             <img src="images/WhatsApp Image 2026-12-11 at 11.38.40 PM.jpeg" alt="WiSE Wisdom Scholarship Examination 2026 Certificate of Excellence Award" loading="lazy">
@@ -387,21 +396,58 @@
 
         </div>
 
-        <!-- Sports & Campus Video Highlight -->
-        <div class="video-showcase-card" style="margin-top: var(--space-12);">
-          <div class="video-showcase-media">
-            <video controls muted playsinline preload="metadata" poster="images/2.jpeg" aria-label="Daruthanzeel Academy Sports Video Highlight">
-              <source src="images/sports-day.mp4" type="video/mp4">
-              Your browser does not support HTML5 video.
-            </video>
+        <!-- Sports, Arts (Sargavasantham) & Al-Falah Full Video Highlights -->
+        <div style="margin-top: var(--space-12);">
+          <div class="section-header" style="margin-bottom: var(--space-6);">
+            <span class="section-tag">Full Campus Videos</span>
+            <h2 style="font-family: var(--font-serif); font-size: clamp(1.65rem, 3vw, 2.2rem);">Sports, Sargavasantham &amp; Al-Falah Videos</h2>
           </div>
-          <div class="video-showcase-body">
-            <span class="section-tag" style="align-self: flex-start;">Sports Highlight</span>
-            <h3 style="font-family: var(--font-serif); font-size: 1.55rem; margin: 0;">Annual Sports &amp; Student Games</h3>
-            <p style="color: var(--color-slate-600); font-size: var(--text-sm); line-height: 1.7; margin: 0;">
-              Watch highlights from Daruthanzeel Academy's student sports and athletics event celebrating active teamwork, energy, and campus spirit.
-            </p>
-            <a href="activities.html#sports" class="btn btn-outline btn-sm" style="align-self: flex-start; margin-top: var(--space-2);">View Sports &amp; Activities &rarr;</a>
+
+          <div class="video-grid">
+            <div class="video-showcase-card">
+              <div class="video-showcase-media">
+                <video controls muted playsinline preload="metadata" poster="images/2.jpeg" data-video-key="sports-day" data-direct-src="images/sports-day.mp4" aria-label="Daruthanzeel Academy Sports Video Highlight">
+                  Your browser does not support HTML5 video.
+                </video>
+              </div>
+              <div class="video-showcase-body">
+                <span class="section-tag" style="align-self: flex-start;">Sport &bull; Video</span>
+                <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin: 0;">Annual Sports &amp; Games</h3>
+                <p style="color: var(--color-slate-600); font-size: var(--text-sm); line-height: 1.6; margin: 0;">
+                  Full highlights from Daruthanzeel Academy's student sports and athletics celebration.
+                </p>
+              </div>
+            </div>
+
+            <div class="video-showcase-card">
+              <div class="video-showcase-media">
+                <video controls playsinline preload="metadata" poster="images/WhatsApp Image 2026-12-11 at 11.38.41 PM.jpeg" data-video-key="sargavasantham" data-direct-src="images/sargavasantham.mp4" aria-label="Sargavasantham Arts Full Video">
+                  Your browser does not support HTML5 video.
+                </video>
+              </div>
+              <div class="video-showcase-body">
+                <span class="section-tag" style="align-self: flex-start;">Arts &bull; Sargavasantham Video</span>
+                <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin: 0;">Sargavasantham Arts Fest</h3>
+                <p style="color: var(--color-slate-600); font-size: var(--text-sm); line-height: 1.6; margin: 0;">
+                  Full video from Sargavasantham cultural competitions and creative student showcases.
+                </p>
+              </div>
+            </div>
+
+            <div class="video-showcase-card">
+              <div class="video-showcase-media">
+                <video controls playsinline preload="metadata" poster="arts/photo_6116326952323977197_y.jpg" data-video-key="al-falah-video" data-direct-src="images/al falah video.mp4" aria-label="Al-Falah Program Full Video">
+                  Your browser does not support HTML5 video.
+                </video>
+              </div>
+              <div class="video-showcase-body">
+                <span class="section-tag" style="align-self: flex-start;">Al-Falah Program &bull; Video</span>
+                <h3 style="font-family: var(--font-serif); font-size: 1.3rem; margin: 0;">Al-Falah Program Highlights</h3>
+                <p style="color: var(--color-slate-600); font-size: var(--text-sm); line-height: 1.6; margin: 0;">
+                  Full video showcasing our Al-Falah Program activities and student growth.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -472,6 +518,10 @@
               <a href="tel:+919633712338">+91 96337 12338 (WhatsApp &amp; Office)</a>
             </div>
             <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+918547323257">+91 85473 23257 (Call Only)</a>
+            </div>
+            <div class="footer-contact-item">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               <a href="mailto:office@daruthanzeel.in">office@daruthanzeel.in</a>
             </div>
@@ -495,5 +545,6 @@
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
   <script src="js/gallery.js"></script>
+  <script src="js/video-loader.js"></script>
 </body>
 </html>
